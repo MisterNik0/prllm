@@ -20,3 +20,5 @@ outputs/*.jsonl
 /data/papers/DGARA_2511_16590_V1.json
 /data/robustness/papers/DGARA_2511_16590_V1_formatted.json
 /project.pdf
+/data/papers/TABARENA_V4.json
+/data/robustness/papers/TABARENA_V4_formatted.json
