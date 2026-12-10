@@ -1,0 +1,161 @@
+{
+  "baseline": {
+    "rows": 6,
+    "valid": 5,
+    "llm_calls": 6,
+    "invalid_ids": [
+      "tabarena_3"
+    ],
+    "accuracy_count": [
+      0,
+      6
+    ],
+    "evidence_precision_count": [
+      0,
+      0
+    ],
+    "evidence_recall_count": [
+      0,
+      10
+    ],
+    "missing": [
+      "tabarena_3"
+    ],
+    "confusions": {
+      "warranted -> insufficient": 5,
+      "warranted -> missing": 1
+    },
+    "raw_verdict_accuracy": [
+      1,
+      6
+    ],
+    "reference_ids_in_context": [
+      9,
+      10
+    ]
+  },
+  "agent": {
+    "rows": 6,
+    "valid": 5,
+    "llm_calls": 12,
+    "invalid_ids": [
+      "tabarena_3"
+    ],
+    "accuracy_count": [
+      0,
+      6
+    ],
+    "evidence_precision_count": [
+      0,
+      0
+    ],
+    "evidence_recall_count": [
+      0,
+      10
+    ],
+    "missing": [
+      "tabarena_3"
+    ],
+    "confusions": {
+      "warranted -> insufficient": 5,
+      "warranted -> missing": 1
+    },
+    "raw_verdict_accuracy": [
+      0,
+      6
+    ],
+    "reference_ids_in_context": [
+      9,
+      10
+    ]
+  },
+  "variants": {
+    "rows": 12,
+    "valid": 10,
+    "llm_calls": 24,
+    "invalid_ids": [
+      "tabarena_3_article_format",
+      "tabarena_5_article_format"
+    ]
+  },
+  "robustness": {
+    "claim_paraphrase": {
+      "same_verdict": [
+        5,
+        6
+      ],
+      "same_evidence": [
+        5,
+        6
+      ],
+      "original_accuracy": [
+        0,
+        6
+      ],
+      "variant_accuracy": [
+        0,
+        6
+      ],
+      "unconfirmed_variants": 6
+    },
+    "article_format": {
+      "same_verdict": [
+        4,
+        6
+      ],
+      "same_evidence": [
+        4,
+        6
+      ],
+      "original_accuracy": [
+        0,
+        6
+      ],
+      "variant_accuracy": [
+        0,
+        6
+      ],
+      "unconfirmed_variants": 6
+    }
+  },
+  "robustness_raw": {
+    "claim_paraphrase": {
+      "same_verdict": [
+        5,
+        6
+      ],
+      "same_evidence": [
+        6,
+        6
+      ],
+      "original_accuracy": [
+        0,
+        6
+      ],
+      "variant_accuracy": [
+        0,
+        6
+      ],
+      "unconfirmed_variants": 6
+    },
+    "article_format": {
+      "same_verdict": [
+        5,
+        6
+      ],
+      "same_evidence": [
+        6,
+        6
+      ],
+      "original_accuracy": [
+        0,
+        6
+      ],
+      "variant_accuracy": [
+        0,
+        6
+      ],
+      "unconfirmed_variants": 6
+    }
+  }
+}

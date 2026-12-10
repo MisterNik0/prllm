@@ -4,5 +4,7 @@
   "dgara_03": "Of the five models in the evaluation, the bottom two by robust success rate (RSR) were AgentCPM-GUI-8B and UI-TARS-1.5-72B.",
   "dgara_04": "Compared with dialogs with two buttons, dialogs that left only the complex action available led to considerably lower robust success rates (RSR) for Qwen2.5-VL-7B and AgentCPM-GUI-8B.",
   "dgara_05": "In runs with interruptions and in runs without them, removing XML coordinates and using screenshots alone caused a smaller decline in task success rate for AgentCPM-GUI than for Gemini2.5-flash.",
-  "dgara_06": "In the crash example, GPT-4o opened the app again and then clicked search without retyping the required query, so the task failed."
+  "dgara_06": "In the crash example, GPT-4o opened the app again and then clicked search without retyping the required query, so the task failed.",
+  "tabarena_1": "Of the 1,053 candidate datasets gathered from 14 previous benchmarks, 51 passed TabArena's curation process.",
+  "tabarena_2": "TabArena tests a default setting plus 200 random hyperparameter settings per model, except for TabICL and TabDPT, for which it tests only the default settings."
 }

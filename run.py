@@ -25,6 +25,8 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--context-tokens", type=int, default=24576)
     parser.add_argument("--context-chars", type=int, default=48000)
+    parser.add_argument("--gpu-layers", type=int, default=0, help="Local model layers to offload")
+    parser.add_argument("--llama-server", type=Path, help="Optional same-version local runtime binary")
     parser.add_argument("--top-k", type=int, default=12)
     parser.add_argument("--no-self-check", action="store_true")
     parser.add_argument("--no-vision", action="store_true", help="Run the agent without PDF image reading")
@@ -34,6 +36,8 @@ def main():
     if args.method == "baseline" and (args.no_self_check or args.no_vision):
         parser.error("--no-self-check and --no-vision are agent ablations")
     is_local = args.provider == "qwen-local"
+    if args.gpu_layers < 0 or (not is_local and (args.gpu_layers or args.llama_server)):
+        parser.error("GPU offload and runtime binary apply to the local provider only")
     if is_local:
         if args.model not in (None, MODEL_ID):
             parser.error(f"The bundled local model is {MODEL_ID}")
@@ -59,7 +63,8 @@ def main():
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     log_path = log_dir / f"{args.method}-{stamp}.jsonl"
     server = (
-        local_server(context_tokens=args.context_tokens, log_path=log_path.with_suffix(".server.log"))
+        local_server(context_tokens=args.context_tokens, log_path=log_path.with_suffix(".server.log"),
+                     gpu_layers=args.gpu_layers, server_path=args.llama_server)
         if is_local else nullcontext(os.environ["SCIAUDIT_BASE_URL"])
     )
     with server as base_url, ExitStack() as resources:

@@ -1,0 +1,232 @@
+{
+  "baseline": {
+    "llm_calls": 6,
+    "verdict_accuracy": {
+      "n": 6,
+      "d": 6,
+      "value": 1.0
+    },
+    "confusion_gold_by_prediction": {
+      "warranted": {
+        "warranted": 6,
+        "overclaimed": 0,
+        "contradicted": 0,
+        "insufficient": 0
+      },
+      "overclaimed": {
+        "warranted": 0,
+        "overclaimed": 0,
+        "contradicted": 0,
+        "insufficient": 0
+      },
+      "contradicted": {
+        "warranted": 0,
+        "overclaimed": 0,
+        "contradicted": 0,
+        "insufficient": 0
+      },
+      "insufficient": {
+        "warranted": 0,
+        "overclaimed": 0,
+        "contradicted": 0,
+        "insufficient": 0
+      }
+    },
+    "f1_by_observed_label": {
+      "warranted": {
+        "n": 12,
+        "d": 12,
+        "value": 1.0
+      }
+    },
+    "macro_f1_observed_labels": 1.0,
+    "evidence_micro_precision": {
+      "n": 7,
+      "d": 43,
+      "value": 0.16279069767441862
+    },
+    "evidence_micro_recall": {
+      "n": 7,
+      "d": 10,
+      "value": 0.7
+    }
+  },
+  "agent": {
+    "llm_calls": 18,
+    "verdict_accuracy": {
+      "n": 4,
+      "d": 6,
+      "value": 0.6666666666666666
+    },
+    "confusion_gold_by_prediction": {
+      "warranted": {
+        "warranted": 4,
+        "overclaimed": 1,
+        "contradicted": 0,
+        "insufficient": 1
+      },
+      "overclaimed": {
+        "warranted": 0,
+        "overclaimed": 0,
+        "contradicted": 0,
+        "insufficient": 0
+      },
+      "contradicted": {
+        "warranted": 0,
+        "overclaimed": 0,
+        "contradicted": 0,
+        "insufficient": 0
+      },
+      "insufficient": {
+        "warranted": 0,
+        "overclaimed": 0,
+        "contradicted": 0,
+        "insufficient": 0
+      }
+    },
+    "f1_by_observed_label": {
+      "warranted": {
+        "n": 8,
+        "d": 10,
+        "value": 0.8
+      },
+      "overclaimed": {
+        "n": 0,
+        "d": 1,
+        "value": 0.0
+      },
+      "insufficient": {
+        "n": 0,
+        "d": 1,
+        "value": 0.0
+      }
+    },
+    "macro_f1_observed_labels": 0.26666666666666666,
+    "evidence_micro_precision": {
+      "n": 6,
+      "d": 27,
+      "value": 0.2222222222222222
+    },
+    "evidence_micro_recall": {
+      "n": 6,
+      "d": 10,
+      "value": 0.6
+    }
+  },
+  "robustness": {
+    "llm_calls": 12,
+    "claim_paraphrase": {
+      "n": 2,
+      "cases": [
+        {
+          "instance_id": "tabarena_1",
+          "variant_id": "tabarena_1_claim_paraphrase",
+          "same_verdict": true,
+          "same_evidence": false,
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_eids": [
+            "b0028",
+            "b0058",
+            "b0032",
+            "b0033",
+            "b0430",
+            "b0016",
+            "b0030",
+            "b0563"
+          ],
+          "variant_eids": [
+            "b0028",
+            "b0409",
+            "b0026",
+            "b0058",
+            "b0542",
+            "b0030",
+            "b0410"
+          ],
+          "source_verdict": "warranted"
+        },
+        {
+          "instance_id": "tabarena_2",
+          "variant_id": "tabarena_2_claim_paraphrase",
+          "same_verdict": true,
+          "same_evidence": false,
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_eids": [
+            "b0024",
+            "b0004",
+            "b0500",
+            "b0395",
+            "b0406"
+          ],
+          "variant_eids": [
+            "b0024",
+            "b0466",
+            "b0019"
+          ],
+          "source_verdict": "warranted"
+        }
+      ]
+    },
+    "article_format": {
+      "n": 2,
+      "cases": [
+        {
+          "instance_id": "tabarena_1",
+          "variant_id": "tabarena_1_article_format",
+          "same_verdict": true,
+          "same_evidence": false,
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_eids": [
+            "b0028",
+            "b0058",
+            "b0032",
+            "b0033",
+            "b0430",
+            "b0016",
+            "b0030",
+            "b0563"
+          ],
+          "variant_eids": [
+            "b0028",
+            "b0409",
+            "b0437",
+            "b0099",
+            "b0542",
+            "b0058",
+            "b0032",
+            "b0016",
+            "b0033",
+            "b0430",
+            "b0030",
+            "b0563"
+          ],
+          "source_verdict": "warranted"
+        },
+        {
+          "instance_id": "tabarena_2",
+          "variant_id": "tabarena_2_article_format",
+          "same_verdict": true,
+          "same_evidence": false,
+          "original_verdict": "warranted",
+          "variant_verdict": "warranted",
+          "original_eids": [
+            "b0024",
+            "b0004",
+            "b0500",
+            "b0395",
+            "b0406"
+          ],
+          "variant_eids": [
+            "b0024",
+            "b0500",
+            "b0395"
+          ],
+          "source_verdict": "warranted"
+        }
+      ]
+    }
+  }
+}
