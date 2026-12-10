@@ -1,0 +1,420 @@
+{
+  "claim_paraphrase": {
+    "same_verdict": [
+      4,
+      8
+    ],
+    "same_evidence": [
+      1,
+      8
+    ],
+    "original_correct": [
+      5,
+      8
+    ],
+    "variant_correct": [
+      3,
+      8
+    ],
+    "semantic_equivalence_checked": [
+      0,
+      8
+    ],
+    "cases": [
+      {
+        "source": "dgara_01",
+        "variant": "dgara_01_claim_paraphrase",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "insufficient",
+        "original_eids": [
+          "b132",
+          "b118",
+          "b119",
+          "b121"
+        ],
+        "variant_eids": [
+          "b132",
+          "b118",
+          "b119"
+        ],
+        "same_verdict": true,
+        "same_evidence": false,
+        "original_correct": false,
+        "variant_correct": false,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_02",
+        "variant": "dgara_02_claim_paraphrase",
+        "original_verdict": "warranted",
+        "variant_verdict": "overclaimed",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b070"
+        ],
+        "variant_eids": [
+          "b010",
+          "b071",
+          "b075",
+          "b076"
+        ],
+        "same_verdict": false,
+        "same_evidence": false,
+        "original_correct": true,
+        "variant_correct": false,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_03",
+        "variant": "dgara_03_claim_paraphrase",
+        "original_verdict": "warranted",
+        "variant_verdict": "insufficient",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b070"
+        ],
+        "variant_eids": [
+          "b070",
+          "b071",
+          "b077",
+          "b078",
+          "b072",
+          "b075",
+          "b006",
+          "b010",
+          "b063",
+          "b021"
+        ],
+        "same_verdict": false,
+        "same_evidence": false,
+        "original_correct": true,
+        "variant_correct": false,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_04",
+        "variant": "dgara_04_claim_paraphrase",
+        "original_verdict": "insufficient",
+        "variant_verdict": "insufficient",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b077",
+          "b078"
+        ],
+        "variant_eids": [
+          "b077"
+        ],
+        "same_verdict": true,
+        "same_evidence": false,
+        "original_correct": false,
+        "variant_correct": false,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_05",
+        "variant": "dgara_05_claim_paraphrase",
+        "original_verdict": "warranted",
+        "variant_verdict": "insufficient",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b083"
+        ],
+        "variant_eids": [
+          "b083",
+          "b081",
+          "b082",
+          "b070",
+          "b071",
+          "b069",
+          "b006",
+          "b010",
+          "b058",
+          "b079",
+          "b076",
+          "b077"
+        ],
+        "same_verdict": false,
+        "same_evidence": false,
+        "original_correct": true,
+        "variant_correct": false,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_06",
+        "variant": "dgara_06_claim_paraphrase",
+        "original_verdict": "overclaimed",
+        "variant_verdict": "warranted",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b085",
+          "b086"
+        ],
+        "variant_eids": [
+          "b085",
+          "b086"
+        ],
+        "same_verdict": false,
+        "same_evidence": true,
+        "original_correct": false,
+        "variant_correct": true,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "tabarena_1",
+        "variant": "tabarena_1_claim_paraphrase",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b0028",
+          "b0058",
+          "b0032",
+          "b0033",
+          "b0430",
+          "b0016",
+          "b0030",
+          "b0563"
+        ],
+        "variant_eids": [
+          "b0028",
+          "b0409",
+          "b0026",
+          "b0058",
+          "b0542",
+          "b0030",
+          "b0410"
+        ],
+        "same_verdict": true,
+        "same_evidence": false,
+        "original_correct": true,
+        "variant_correct": true,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "tabarena_2",
+        "variant": "tabarena_2_claim_paraphrase",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b0024",
+          "b0004",
+          "b0500",
+          "b0395",
+          "b0406"
+        ],
+        "variant_eids": [
+          "b0024",
+          "b0466",
+          "b0019"
+        ],
+        "same_verdict": true,
+        "same_evidence": false,
+        "original_correct": true,
+        "variant_correct": true,
+        "semantic_equivalence_checked": false
+      }
+    ]
+  },
+  "article_format": {
+    "same_verdict": [
+      8,
+      8
+    ],
+    "same_evidence": [
+      4,
+      8
+    ],
+    "original_correct": [
+      5,
+      8
+    ],
+    "variant_correct": [
+      5,
+      8
+    ],
+    "semantic_equivalence_checked": [
+      0,
+      8
+    ],
+    "cases": [
+      {
+        "source": "dgara_01",
+        "variant": "dgara_01_article_format",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "insufficient",
+        "original_eids": [
+          "b132",
+          "b118",
+          "b119",
+          "b121"
+        ],
+        "variant_eids": [
+          "b132"
+        ],
+        "same_verdict": true,
+        "same_evidence": false,
+        "original_correct": false,
+        "variant_correct": false,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_02",
+        "variant": "dgara_02_article_format",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b070"
+        ],
+        "variant_eids": [
+          "b070"
+        ],
+        "same_verdict": true,
+        "same_evidence": true,
+        "original_correct": true,
+        "variant_correct": true,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_03",
+        "variant": "dgara_03_article_format",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b070"
+        ],
+        "variant_eids": [
+          "b070"
+        ],
+        "same_verdict": true,
+        "same_evidence": true,
+        "original_correct": true,
+        "variant_correct": true,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_04",
+        "variant": "dgara_04_article_format",
+        "original_verdict": "insufficient",
+        "variant_verdict": "insufficient",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b077",
+          "b078"
+        ],
+        "variant_eids": [
+          "b077",
+          "b078"
+        ],
+        "same_verdict": true,
+        "same_evidence": true,
+        "original_correct": false,
+        "variant_correct": false,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_05",
+        "variant": "dgara_05_article_format",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b083"
+        ],
+        "variant_eids": [
+          "b083"
+        ],
+        "same_verdict": true,
+        "same_evidence": true,
+        "original_correct": true,
+        "variant_correct": true,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "dgara_06",
+        "variant": "dgara_06_article_format",
+        "original_verdict": "overclaimed",
+        "variant_verdict": "overclaimed",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b085",
+          "b086"
+        ],
+        "variant_eids": [
+          "b087",
+          "b085",
+          "b086"
+        ],
+        "same_verdict": true,
+        "same_evidence": false,
+        "original_correct": false,
+        "variant_correct": false,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "tabarena_1",
+        "variant": "tabarena_1_article_format",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b0028",
+          "b0058",
+          "b0032",
+          "b0033",
+          "b0430",
+          "b0016",
+          "b0030",
+          "b0563"
+        ],
+        "variant_eids": [
+          "b0028",
+          "b0409",
+          "b0437",
+          "b0099",
+          "b0542",
+          "b0058",
+          "b0032",
+          "b0016",
+          "b0033",
+          "b0430",
+          "b0030",
+          "b0563"
+        ],
+        "same_verdict": true,
+        "same_evidence": false,
+        "original_correct": true,
+        "variant_correct": true,
+        "semantic_equivalence_checked": false
+      },
+      {
+        "source": "tabarena_2",
+        "variant": "tabarena_2_article_format",
+        "original_verdict": "warranted",
+        "variant_verdict": "warranted",
+        "reference_verdict": "warranted",
+        "original_eids": [
+          "b0024",
+          "b0004",
+          "b0500",
+          "b0395",
+          "b0406"
+        ],
+        "variant_eids": [
+          "b0024",
+          "b0500",
+          "b0395"
+        ],
+        "same_verdict": true,
+        "same_evidence": false,
+        "original_correct": true,
+        "variant_correct": true,
+        "semantic_equivalence_checked": false
+      }
+    ]
+  }
+}
