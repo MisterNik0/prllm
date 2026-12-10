@@ -1,0 +1,8 @@
+{
+  "dgara_01": "Across eight Android apps, D-GARA-152 comprises 152 tasks.",
+  "dgara_02": "With interruptions on D-GARA-152, each of the five tested models succeeded at fewer tasks. The mean decline in task success rate was greater than 17.5 percentage points.",
+  "dgara_03": "Of the five models in the evaluation, the bottom two by robust success rate (RSR) were AgentCPM-GUI-8B and UI-TARS-1.5-72B.",
+  "dgara_04": "Compared with dialogs with two buttons, dialogs that left only the complex action available led to considerably lower robust success rates (RSR) for Qwen2.5-VL-7B and AgentCPM-GUI-8B.",
+  "dgara_05": "In runs with interruptions and in runs without them, removing XML coordinates and using screenshots alone caused a smaller decline in task success rate for AgentCPM-GUI than for Gemini2.5-flash.",
+  "dgara_06": "In the crash example, GPT-4o opened the app again and then clicked search without retyping the required query, so the task failed."
+}

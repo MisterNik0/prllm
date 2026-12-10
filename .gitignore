@@ -1,0 +1,22 @@
+# Never commit local secrets or environments
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+# Local runtime logs and generated predictions (keep folder via .gitkeep)
+logs/*.json
+logs/*.jsonl
+logs/*.server.log
+outputs/*.json
+outputs/*.jsonl
+/data/local/
+/data/papers/DGARA_2511_16590_V1.json
+/data/robustness/papers/DGARA_2511_16590_V1_formatted.json
+/project.pdf

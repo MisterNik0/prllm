@@ -1,0 +1,61 @@
+import argparse
+import json
+import textwrap
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.paper_loader import paper_for
+from src.validation import ROOT, index_unique, json_line, read_jsonl
+
+FOLDER = ROOT / "data/robustness"
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Generate two draft variants per selected original")
+    parser.add_argument("--input", type=Path, default=ROOT / "data/submission/inputs.jsonl")
+    parser.add_argument("--paraphrases", type=Path, default=FOLDER / "paraphrases.json")
+    args = parser.parse_args()
+    originals = index_unique(read_jsonl(args.input, "input"))
+    paraphrases = json.loads(args.paraphrases.read_text(encoding="utf-8-sig"))
+    inputs = []
+    manifest = []
+    copies = {}
+    manifest_path = FOLDER / "manifest.jsonl"
+    previous = index_unique(read_jsonl(manifest_path), "variant_instance_id") if manifest_path.exists() else {}
+    if any(entry["semantic_equivalence_checked"] for entry in previous.values()):
+        raise ValueError("The manifest contains human reviews. Preserve it before rebuilding variants.")
+    for iid, paraphrase in paraphrases.items():
+        original = originals[iid]
+        if not isinstance(paraphrase, str) or not paraphrase.strip() or paraphrase == original["claim"]["text"]:
+            raise ValueError(f"{iid}: expected a distinct, nonempty paraphrase")
+        paper_id = original["paper_id"]
+        path = f"data/robustness/papers/{paper_id}_formatted.json"
+        paper = paper_for(original)
+        if path not in copies:
+            copies[path] = {
+                **paper, "blocks": [
+                    {**block, "text": textwrap.fill(" ".join(block["text"].split()), width=68,
+                        break_long_words=False, break_on_hyphens=False)}
+                    for block in paper["blocks"]
+                ],
+            }
+        for transformation, variant in (
+            ("claim_paraphrase", {**original, "claim": {**original["claim"], "text": paraphrase}}),
+            ("article_format", {**original, "article_path": path}),
+        ):
+            variant_id = f"{iid}_{transformation}"
+            inputs.append({**variant, "instance_id": variant_id})
+            manifest.append(dict(source_instance_id=iid, variant_instance_id=variant_id,
+                                 transformation=transformation, semantic_equivalence_checked=False,
+                                 checked_by=None))
+
+    for path, copy in copies.items():
+        (ROOT / path).write_text(json.dumps(copy, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (FOLDER / "inputs.jsonl").write_text("".join(map(json_line, inputs)), encoding="utf-8")
+    manifest_path.write_text("".join(map(json_line, manifest)), encoding="utf-8")
+    print(f"{len(paraphrases)} originals, {len(inputs)} variants awaiting human review")
+
+
+if __name__ == "__main__":
+    main()

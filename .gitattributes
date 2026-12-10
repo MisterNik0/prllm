@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Preserve the exact bytes of recorded model responses and their exported logs.
+data/submission/*_raw.jsonl -text diff whitespace=trailing-space,space-before-tab,cr-at-eol
+reports/experiments/*.jsonl -text diff whitespace=trailing-space,space-before-tab,cr-at-eol
