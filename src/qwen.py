@@ -20,8 +20,9 @@ LOCAL_HTTP = build_opener(ProxyHandler({}))
 
 
 @contextmanager
-def local_server(*, context_tokens, log_path, vision=False):
-    if not SERVER.is_file() or not WEIGHTS.is_file():
+def local_server(*, context_tokens, log_path, vision=False, gpu_layers=0, server_path=None):
+    server_path = SERVER if server_path is None else server_path
+    if not server_path.is_file() or not WEIGHTS.is_file():
         raise ValueError("Local Qwen is not installed. Run: python scripts/setup_qwen.py")
     if vision and not (VISION_WEIGHTS.is_file() and VISION_PROJECTOR.is_file()):
         raise ValueError("Local Qwen-VL is not installed. Run: python scripts/setup_qwen.py --vision")
@@ -33,9 +34,9 @@ def local_server(*, context_tokens, log_path, vision=False):
         port = address.getsockname()[1]
     url = f"http://127.0.0.1:{port}"
     command = [
-        str(SERVER), "--model", str(weights), "--alias", model,
+        str(server_path), "--model", str(weights), "--alias", model,
         "--host", "127.0.0.1", "--port", str(port), "--ctx-size", str(context_tokens),
-        "--parallel", "1", "--n-gpu-layers", "0", "--no-context-shift",
+        "--parallel", "1", "--n-gpu-layers", str(gpu_layers), "--no-context-shift",
     ]
     if vision:
         command.extend(["--mmproj", str(VISION_PROJECTOR), "--no-mmproj-offload"])

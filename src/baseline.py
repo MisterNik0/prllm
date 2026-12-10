@@ -45,6 +45,11 @@ def judge(llm, stage, row, blocks, instruction, *, check_citations=True):
     if "instance_id" in result:
         raise ValueError(f"{stage}: unexpected instance_id from model")
     result = {"instance_id": row["instance_id"], **result}
+    # Citations are a set of block IDs. Some grammar backends ignore uniqueItems.
+    # Preserve the model's original payload in LLM.calls and keep first-citation order.
+    citations = result.get("predicted_eids")
+    if isinstance(citations, list) and all(isinstance(bid, str) for bid in citations):
+        result["predicted_eids"] = list(dict.fromkeys(citations))
     validate("prediction", result)
     if check_citations:
         validate_eids(result, blocks)

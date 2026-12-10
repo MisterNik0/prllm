@@ -11,6 +11,14 @@ from src.validation import ROOT, index_unique, json_line, read_jsonl
 FOLDER = ROOT / "data/robustness"
 
 
+def reformat_block(block):
+    if block["kind"] == "table":
+        # A table's line breaks separate rows even when there are no structured cells.
+        return block["text"].replace(" | ", "   |   ")
+    return textwrap.fill(" ".join(block["text"].split()), width=68,
+                         break_long_words=False, break_on_hyphens=False)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generate two draft variants per selected original")
     parser.add_argument("--input", type=Path, default=ROOT / "data/submission/inputs.jsonl")
@@ -35,8 +43,7 @@ def main():
         if path not in copies:
             copies[path] = {
                 **paper, "blocks": [
-                    {**block, "text": textwrap.fill(" ".join(block["text"].split()), width=68,
-                        break_long_words=False, break_on_hyphens=False)}
+                    {**block, "text": reformat_block(block)}
                     for block in paper["blocks"]
                 ],
             }
