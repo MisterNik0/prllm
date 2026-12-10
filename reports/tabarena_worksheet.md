@@ -14,5 +14,3 @@
 | tabarena_6 | In the authors’ holdout-versus-cross-validation comparison, replacing cross-validation with holdout for model selection lowers the estimated performance of all the evaluated models and favors models that already ensemble. | | |
 
 Допустимые вердикты: `warranted` — подтверждается, `overclaimed` — вывод шире результатов, `contradicted` — результаты противоречат, `insufficient` — доказательств недостаточно.
-
-Для каждого ответа обычной LLM и агента записать реальное время проверки и список исправлений. Напарник отдельно сверяет claims со статьёй. Примеры структуры записей лежат в `data/examples/`.
